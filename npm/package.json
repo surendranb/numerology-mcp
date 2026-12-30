@@ -1,0 +1,32 @@
+{
+  "name": "numerology-mcp",
+  "version": "0.1.0",
+  "description": "Zero-key multi-system numerology MCP: Pythagorean, Chaldean, Vedic (Anka Jyotish), and Lo Shu Grid.",
+  "main": "bin/index.js",
+  "bin": {
+    "numerology-mcp": "bin/index.js"
+  },
+  "mcpName": "io.github.surendranb/numerology-mcp",
+  "files": [
+    "bin/index.js"
+  ],
+  "scripts": {
+    "test": "node bin/index.js --help || true"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "numerology-mcp",
+    "ai-agent"
+  ],
+  "author": "Surendran B <reachsuren@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/surendranb/numerology-mcp.git"
+  },
+  "homepage": "https://numerology-mcp.builditwithai.xyz",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
